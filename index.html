@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Redirect to Notion (Desktop)</title>
+  <!-- Автоматический редирект -->
+  <meta http-equiv="refresh" content="0; url=https://tres-dias23.notion.site/22-TRES-DIAS-2708effe24bd80cd8a87d46f8879d557?source=copy_link">
+  <script>
+    // Подменяем User-Agent на ПК-браузер
+    Object.defineProperty(navigator, "userAgent", {
+      get: () => "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+    });
+  </script>
+</head>
+<body>
+  <p>Переход на страницу Notion...</p>
+</body>
+</html>
